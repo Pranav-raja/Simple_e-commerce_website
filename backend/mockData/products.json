@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "productId": "PROD001",
+    "price": 79.99,
+    "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life",
+    "image": [
+      {
+        "url": "https://example.com/images/headphones1.jpg",
+        "filename": "headphones1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "stock": 45,
+    "seller": "TechStore",
+    "numOfReviews": 128,
+    "createdAt": "2026-02-01T10:30:00Z"
+  },
+  {
+    "name": "USB-C Fast Charger",
+    "productId": "PROD002",
+    "price": 29.99,
+    "description": "65W USB-C charger compatible with laptops and smartphones",
+    "image": [
+      {
+        "url": "https://example.com/images/charger1.jpg",
+        "filename": "charger1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "stock": 120,
+    "seller": "PowerTech",
+    "numOfReviews": 89,
+    "createdAt": "2026-02-02T14:15:00Z"
+  },
+  {
+    "name": "Mechanical Keyboard RGB",
+    "productId": "PROD003",
+    "price": 119.99,
+    "description": "Professional mechanical keyboard with customizable RGB lighting and mechanical switches",
+    "image": [
+      {
+        "url": "https://example.com/images/keyboard1.jpg",
+        "filename": "keyboard1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "stock": 35,
+    "seller": "GamingGear",
+    "numOfReviews": 156,
+    "createdAt": "2026-02-03T09:45:00Z"
+  },
+  {
+    "name": "4K Webcam",
+    "productId": "PROD004",
+    "price": 149.99,
+    "description": "Ultra HD 4K webcam with auto-focus and built-in microphone for streaming",
+    "image": [
+      {
+        "url": "https://example.com/images/webcam1.jpg",
+        "filename": "webcam1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "stock": 28,
+    "seller": "StreamPro",
+    "numOfReviews": 67,
+    "createdAt": "2026-02-04T11:20:00Z"
+  },
+  {
+    "name": "Portable SSD 1TB",
+    "productId": "PROD005",
+    "price": 89.99,
+    "description": "Fast external SSD with 1TB storage and USB 3.2 interface",
+    "image": [
+      {
+        "url": "https://example.com/images/ssd1.jpg",
+        "filename": "ssd1.jpg"
+      }
+    ],
+    "category": "Storage",
+    "stock": 52,
+    "seller": "DataVault",
+    "numOfReviews": 203,
+    "createdAt": "2026-02-05T16:30:00Z"
+  },
+  {
+    "name": "Ergonomic Mouse",
+    "productId": "PROD006",
+    "price": 39.99,
+    "description": "Wireless ergonomic mouse designed for comfort during long working sessions",
+    "image": [
+      {
+        "url": "https://example.com/images/mouse1.jpg",
+        "filename": "mouse1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "stock": 95,
+    "seller": "ComfortTech",
+    "numOfReviews": 112,
+    "createdAt": "2026-02-06T13:00:00Z"
+  },
+  {
+    "name": "Monitor Stand with USB Hub",
+    "productId": "PROD007",
+    "price": 59.99,
+    "description": "Adjustable monitor stand with integrated USB 3.0 hub and storage drawer",
+    "image": [
+      {
+        "url": "https://example.com/images/stand1.jpg",
+        "filename": "stand1.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "stock": 40,
+    "seller": "WorkStation",
+    "numOfReviews": 87,
+    "createdAt": "2026-02-07T10:15:00Z"
+  },
+  {
+    "name": "HDMI 2.1 Cable 3-Pack",
+    "productId": "PROD008",
+    "price": 24.99,
+    "description": "High-speed HDMI 2.1 cables supporting 4K@120Hz and 8K@60Hz",
+    "image": [
+      {
+        "url": "https://example.com/images/hdmi1.jpg",
+        "filename": "hdmi1.jpg"
+      }
+    ],
+    "category": "Cables",
+    "stock": 150,
+    "seller": "CableHub",
+    "numOfReviews": 145,
+    "createdAt": "2026-02-08T15:45:00Z"
+  },
+  {
+    "name": "Laptop Cooling Pad",
+    "productId": "PROD009",
+    "price": 49.99,
+    "description": "Aluminum laptop cooling pad with dual fans and adjustable height",
+    "image": [
+      {
+        "url": "https://example.com/images/cooler1.jpg",
+        "filename": "cooler1.jpg"
+      }
+    ],
+    "category": "Cooling",
+    "stock": 63,
+    "seller": "CoolTech",
+    "numOfReviews": 98,
+    "createdAt": "2026-02-09T12:30:00Z"
+  },
+  {
+    "name": "LED Desk Lamp with USB",
+    "productId": "PROD010",
+    "price": 44.99,
+    "description": "Dimmable LED desk lamp with USB charging port and memory function",
+    "image": [
+      {
+        "url": "https://example.com/images/lamp1.jpg",
+        "filename": "lamp1.jpg"
+      }
+    ],
+    "category": "Lighting",
+    "stock": 78,
+    "seller": "BrightHome",
+    "numOfReviews": 134,
+    "createdAt": "2026-02-10T08:20:00Z"
+  }
+]
